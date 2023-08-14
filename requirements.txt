@@ -1,0 +1,19 @@
+# core
+torch>=2.0
+numpy>=1.21
+
+# perception demo and figures
+matplotlib>=3.4
+
+# explainability (LIME / SHAP analyses)
+scikit-learn>=1.0
+pandas>=1.3
+lime>=0.2
+shap>=0.41
+
+# environment interface (airsim_env subclasses gym.Env)
+gym>=0.21
+
+# simulator client - Windows only; the perception module and the tests that
+# stub the client do not need it
+airsim>=1.8  # ; sys_platform == "win32"
