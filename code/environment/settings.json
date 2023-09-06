@@ -1,0 +1,69 @@
+{
+  "SettingsVersion": 1.2,
+  
+  "SimMode": "Multirotor",
+  
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "UseMultirotorPhysicsEngine": true,
+      "AutoCreate": true,
+      "ModelType": "Quadrotor",
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": -5.0,
+      "Yaw": 0.0
+    }
+  },
+  
+  "DefaultVehicleConfig": "Drone1",
+  
+  "ApiServerPort": 41451,
+  "ApiServerBindIp": "0.0.0.0",
+  
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {
+        "ImageType": 0,
+        "PixelsAsFloat": false,
+        "Compress": false
+      }
+    ],
+    "NoiseModel": "SimpleMatrixBasedModel",
+    "NoiseParams": [
+      {
+        "Walls": true,
+        "Sky": false,
+        "Ground": true,
+        "Enabled": true
+      }
+    ]
+  },
+  
+  "RecordingSetting": {
+    "RecordOnMove": true,
+    "RecordInterval": 0.033,
+    "Folder": ""
+  },
+  
+  "EngineSettings": {
+    "SimSpeedMultiplier": 1.0,
+    "EnableStabilityAssist": true,
+    "EnforceBoundsZ": true,
+    "Warning": "Engine settings determines the minimum quality, performance."
+  },
+  
+  "SubWindows": [
+    {
+      "WindowID": 0,
+      "ImageType": 0,
+      "VehicleName": "Drone1",
+      "CameraName": "0",
+      "ShowOnScreen": true
+    }
+  ],
+  
+  "Logging": {
+    "Level": 1
+  }
+}
