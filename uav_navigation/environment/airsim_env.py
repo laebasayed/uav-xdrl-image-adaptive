@@ -383,9 +383,10 @@ class AirSimLandscapeEnv(gym.Env):
             [distance_to_goal, relative_z_pose, relative_yaw,
              linear_velocity_xy, linear_velocity_z, angular_velocity_yawrate]
 
-        The defogged depth image is used to recover visibility; the geometric
-        terms come from the AirSim state and the goal position directly, so the
-        distance and heading to the goal remain well defined in fog.
+        All six are geometric or kinematic, taken from the AirSim state and the
+        goal position. The defogged depth image is not part of the state; it is
+        used for the obstacle-clearance term of the reward (see _compute_reward)
+        and kept in self.last_visibility for logging and the fog study.
 
         Returns:
             observation: [6] state normalised to [-1, 1]
