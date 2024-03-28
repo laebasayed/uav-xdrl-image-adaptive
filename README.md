@@ -13,14 +13,28 @@ made interpretable with SHAP and LIME.
 | **Institution** | Visvesvaraya National Institute of Technology, Nagpur |
 | **Year** | 2023–2024 |
 
-The method, experiments and measured results are reported in:
+## Publications
+
+The method, experiments and measured results are reported in two papers:
+
+**[1] SCES 2024** — IEEE Students Conference on Engineering and Systems, Prayagraj, India
 
 > L. J. Sayed, P. K. Souripalli and S. S. Chiddarwar,
 > *"Autonomous Navigation of Drones Using Explainable Deep Reinforcement Learning in
-> Foggy Environment"*, 2024 IEEE Students Conference on Engineering and Systems (SCES),
-> Prayagraj, India, 2024.
+> Foggy Environment"*, 2024 IEEE Students Conference on Engineering and Systems (SCES).
+> DOI: [10.1109/SCES61914.2024.10652534](https://doi.org/10.1109/SCES61914.2024.10652534)
+> · [IEEE Xplore](https://ieeexplore.ieee.org/document/10652534)
 
-**The results are in the paper.** This repository holds the implementation, not a
+**[2] WMSCI 2024** — World Multi-Conference on Systemics, Cybernetics and Informatics
+
+> L. J. Sayed, P. K. Souripalli and S. S. Chiddarwar,
+> *"Autonomous Navigation of Drones Using Explainable Deep Reinforcement Learning in
+> Complex (Foggy) Environment"*, Proceedings of the 28th World Multi-Conference on
+> Systemics, Cybernetics and Informatics (WMSCI 2024).
+> DOI: [10.54808/WMSCI2024.01.44](https://doi.org/10.54808/WMSCI2024.01.44)
+> · [IIIS proceedings](https://www.iiis.org/DOI2024/SA031PL/)
+
+**The results are in those papers.** This repository holds the implementation, not a
 reproduction of the published outcomes.
 
 ## What is here
